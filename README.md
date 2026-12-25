@@ -1,131 +1,114 @@
 <div align="center">
 
-### Hi Folks, I'm Modassir Ali
+<a href="https://github.com/codehub001">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+Folks%2C+I'm+Md+Modassir+Ali+%F0%9F%91%8B;M2+DKAI+%40+Universit%C3%A9+Paris-Saclay;Neurosymbolic+AI+%E2%80%A2+Constraint+Programming+%E2%80%A2+DL+for+NLP;Building+Production-Grade+ML+%26+Research+Systems" alt="Typing SVG" />
+</a>
 
-### AI Engineer • Machine Learning & Deep Learning
+### AI Engineer & Research Scientist (M2 DKAI @ Université Paris-Saclay)
 
-<sub>Building practical ML systems • Data Analytics • Deep Learning • MLOps • Python</sub>
+<sub>Neurosymbolic AI • Constraint Programming (Choco-Solver) • Deep Learning for NLP • Multimodal ML & MLOps</sub>
 
-<br>
-<br>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=flat-square&logo=vercel&logoColor=white)](https://modassirali.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-codehub001-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/codehub001)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-codehub01-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codehub01/)
-[![Hashnode](https://img.shields.io/badge/Hashnode-codehub01-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://hashnode.com/@codehub01)
-[![Email](https://img.shields.io/badge/Email-modassirali66-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:modassirali66@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://modassirali.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-codehub001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codehub001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-codehub01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codehub01/)
+[![Hashnode](https://img.shields.io/badge/Hashnode-codehub01-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@codehub01)
+[![Email](https://img.shields.io/badge/Email-modassirali66-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:modassirali66@gmail.com)
 
 </div>
 
+---
 
-### About Me
+### 🧬 About Me
 
-I'm an AI Engineer focused on building *practical machine learning systems* and turning raw data into clear, useful decisions. I work across the full pipeline: analysis, feature engineering, model training, evaluation, deployment, and continuous improvement.
-
-I care about models that work beyond notebooks — clean experiments, reliable pipelines, readable results, and production-minded thinking.
+I am an **AI Engineer & M2 DKAI Researcher at Université Paris-Saclay**, working at the intersection of **Neurosymbolic AI**, **Declarative Constraint Programming**, **Deep Learning for NLP**, and **Production ML Systems**. My work bridges formal mathematical rigor (graph homomorphism, CSP propagation, variational regularization) with scalable end-to-end deployment.
 
 ```typescript
 const codehub001 = {
-    location: "India",
-    role: ["AI Engineer", "Machine Learning & Deep Learning Practitioner", "MLOps Enthusiast"],
-    currentFocus: [
-        "Face Recognition using ML & Deep Learning",
-        "Model evaluation and deployment",
-        "Structured DSA practice"
+    affiliation: "Université Paris-Saclay (M2 Data & Knowledge Engineering / AI)",
+    role: ["AI Engineer", "ML & Neurosymbolic Researcher", "MLOps Practitioner"],
+    researchInterests: [
+        "Neurosymbolic KGQA (SPARQL Graph Homomorphism vs. LLMs)",
+        "Declarative Constraint-Based Pattern Mining (Choco-Solver / chocominer)",
+        "Neural Language Modeling & Variational Regularization (PyTorch)"
     ],
-    learning: ["CRISP-DM", "SEMMA", "OSEM", "TDSP", "DataOps"],
-    openTo: ["AI/ML collaboration", "Data Analytics projects", "Computer Vision work"]
+    openTo: ["PhD Opportunities (Europe / US)", "AI/ML Research & Engineering Roles", "Research Collaborations"]
 };
 ```
 
+---
 
+### ⚡ Live Profile Snapshot *(Auto-Updated via GitHub Actions)*
 
-### Current Work
+<!-- PROFILE-STATS:START -->
+- **Currently Working On:** [Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP](https://github.com/codehub001/Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP)
+- **Public Repositories:** `4` flagship research systems & growing
+- **Focus:** Neurosymbolic AI, Constraint Programming, Deep Learning for NLP, Multimodal AgriAI
+<!-- PROFILE-STATS:END -->
 
-| Focus | Details |
-|---|---|
-| **Building** | [Face Recognition using ML & Deep Learning](https://github.com/codehub001/Face-Recognition-using-ML-And-Deeplearning-) |
-| **Learning** | CRISP-DM, SEMMA, OSEM, TDSP, DataOps |
-| **Practicing** | [DSA Challenge Sheet](https://github.com/codehub001/CrackYourInternship) |
-| **Writing** | ML systems and project lessons on [Hashnode](https://hashnode.com/@codehub01) |
-| **Open to** | Collaboration in AI/ML, Data Analytics, and Computer Vision projects |
+---
 
+### 🚀 Latest Repositories *(Auto-Synced with Latest Push)*
 
+<!-- LATEST-PROJECTS:START -->
+| Repository | Focus & Technical Stack | Language | Last Updated |
+| :--- | :--- | :---: | :---: |
+| [Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP](https://github.com/codehub001/Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP) | Multi-Label Biomedical TextCNN (LitCovid), Autoregressive LSTM & Variational Dropout (TinyStories), Word2Vec | `Jupyter Notebook` | `Live` |
+| [Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM](https://github.com/codehub001/Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM) | Deterministic SPARQL Execution (QLever, Oxigraph) vs. Direct, 1-Hop Grounded & Serialized LLM Answering | `Jupyter Notebook` | `Live` |
+| [Constraint-Mining-CP-Choco-ParisSaclay](https://github.com/codehub001/Constraint-Mining-CP-Choco-ParisSaclay) | Declarative Constraint-Based Pattern Mining (Choco-Solver 4.10.18, chocominer 3.0.0, Apriori/LCM/HUIM, MIMIC-III) | `Java` | `Live` |
+| [Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian](https://github.com/codehub001/Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian) | IJNRD-Published Multimodal Precision Agriculture System (ResNet-9 CNN, XGBoost, Random Forest, Bayesian Ridge) | `Python` | `Live` |
+<!-- LATEST-PROJECTS:END -->
 
-### Blog Posts
+---
+
+### 📝 Latest Blog Posts *(Auto-Synced from Hashnode)*
 
 <!-- BLOG-POST-LIST:START -->
-- More posts coming soon at [hashnode.com/@codehub01](https://hashnode.com/@codehub01)
+- Technical articles & research notes coming soon at [hashnode.com/@codehub01](https://hashnode.com/@codehub01)
 <!-- BLOG-POST-LIST:END -->
 
+---
 
+### 🛠️ Technical Stack
 
-### Connect with Me
+<div align="center">
 
-<p>
-  <a href="https://github.com/codehub001">
-    <img src="https://skillicons.dev/icons?i=github" height="38" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/codehub01/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="38" alt="LinkedIn" />
-  </a>
-  <a href="https://hashnode.com/@codehub01">
-    <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" height="38" alt="Hashnode" />
-  </a>
-  <a href="mailto:modassirali66@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="38" alt="Email" />
-  </a>
-</p>
+![AI/ML](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,java,opencv)
+![Data & DB](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite)
+![Cloud & Ops](https://skillicons.dev/icons?i=aws,azure,gcp,docker,git,githubactions,maven)
 
+`PyTorch` · `XGBoost` · `Choco-Solver` · `SPARQL / RDF` · `Pandas` · `NumPy` · `Scikit-learn` · `Flask` · `JUnit 5`
 
-### Languages and Tools
+</div>
 
-![Python](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv)
-![DB](https://skillicons.dev/icons?i=mysql,postgres,mongodb)
-![Cloud](https://skillicons.dev/icons?i=aws,azure,gcp,docker,git)
-![Dev](https://skillicons.dev/icons?i=vscode,html,css,js,react)
- 
-Pandas · NumPy · Matplotlib · Seaborn · Tableau · Power BI
+---
 
-
-### Areas of Expertise
-
-**Data Analysis & Engineering**
-Feature engineering, data cleaning, exploratory analysis, data wrangling, and pipeline design.
-
-**Machine Learning**
-Classical ML algorithms, model selection, validation, tuning, and explainability.
-
-**Deep Learning**
-Neural network workflows for computer vision and language-focused experiments.
-
-**MLOps & Deployment**
-Reproducible workflows, model packaging, cloud-based deployment, and production-minded monitoring.
-
-### GitHub Activity
+### 📊 GitHub Analytics
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=codehub001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=codehub001&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-
-<br>
-<br>
-
+<br/><br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codehub001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="155" />
+<br/><br/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=codehub001&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="95%" />
 
 </div>
 
+---
 
 <div align="center">
 
-*Let's connect and build something useful with data.*
+*Open to PhD positions, Research Collaborations, and AI/ML Engineering roles.*
 
-<br>
+<br/>
 
 <a href="mailto:modassirali66@gmail.com">Email</a> •
 <a href="https://www.linkedin.com/in/codehub01/">LinkedIn</a> •
 <a href="https://github.com/codehub001">GitHub</a> •
-<a href="https://hashnode.com/@codehub01">Hashnode</a>
+<a href="https://hashnode.com/@codehub01">Hashnode</a> •
+<a href="https://modassirali.vercel.app/">Portfolio</a>
 
 </div>
