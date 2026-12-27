@@ -44,7 +44,7 @@ const codehub001 = {
 <!-- PROFILE-STATS:START -->
 - **Currently Working On (Latest Push):** [Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP](https://github.com/codehub001/Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP)
 - **Public Repositories:** `31` · **Total Stars:** `16`
-- **Last Auto-Synced:** `2026-12-27 12:56 UTC`
+- **Last Auto-Synced:** `2026-12-27 16:32 UTC`
 <!-- PROFILE-STATS:END -->
 
 ---
@@ -54,10 +54,10 @@ const codehub001 = {
 <!-- LATEST-PROJECTS:START -->
 | Repository | Description | Language | Last Pushed |
 | :--- | :--- | :---: | :---: |
-| [Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP](https://github.com/codehub001/Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP) | Deep Learning for NLP: Multi-Label Biomedical TextCNN (LitCovid), Autoregressive LSTM & Variational Dropout... | `Jupyter Notebook` | `2026-12-25` |
-| [Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM](https://github.com/codehub001/Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM) | Neurosymbolic KGQA Benchmark: Deterministic SPARQL Execution (QLever, Oxigraph) vs. Direct, 1-Hop Grounded ... | `Jupyter Notebook` | `2026-12-25` |
-| [Declarative-Constraint-Pattern-Mining-ParisSaclay-Choco-MIMIC](https://github.com/codehub001/Declarative-Constraint-Pattern-Mining-ParisSaclay-Choco-MIMIC) | Declarative Constraint-Based Pattern Mining vs. Classical Algorithms (Apriori, LCM, HUIM, SPMF, Choco Solve... | `Java` | `2026-12-25` |
-| [Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian](https://github.com/codehub001/Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian) | AI-Guided Precision Agriculture & Decision Support System (IJNRD Published) — XGBoost, PyTorch ResNet-9, Ra... | `Jupyter Notebook` | `2026-12-25` |
+| [Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP](https://github.com/codehub001/Neural-Language-Modeling-TextCNN-LSTM-VariationalDropout-NLP) | Deep Learning for NLP: Multi-Label Biomedical TextCNN (LitCovid), Autoregressive LSTM & Variational Dropout... | `Jupyter Notebook` | `2026-12-27` |
+| [Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM](https://github.com/codehub001/Neurosymbolic-KGQA-GraphHomomorphism-SPARQL-vs-LLM) | Neurosymbolic KGQA Benchmark: Deterministic SPARQL Execution (QLever, Oxigraph) vs. Direct, 1-Hop Grounded ... | `Jupyter Notebook` | `2026-12-27` |
+| [Declarative-Constraint-Pattern-Mining-ParisSaclay-Choco-MIMIC](https://github.com/codehub001/Declarative-Constraint-Pattern-Mining-ParisSaclay-Choco-MIMIC) | Declarative Constraint-Based Pattern Mining vs. Classical Algorithms (Apriori, LCM, HUIM, SPMF, Choco Solve... | `Java` | `2026-12-27` |
+| [Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian](https://github.com/codehub001/Crop-Harvest-Multimodal-Precision-AgriAI-ResNet9-XGBoost-Bayesian) | AI-Guided Precision Agriculture & Decision Support System (IJNRD Published) — XGBoost, PyTorch ResNet-9, Ra... | `Jupyter Notebook` | `2026-12-27` |
 | [TowerMind](https://github.com/codehub001/TowerMind) | Research & engineering repository | `Python` | `2026-11-06` |
 | [udlbook](https://github.com/codehub001/udlbook) | Understanding Deep Learning - Simon J.D. Prince | `Research` | `2026-07-18` |
 <!-- LATEST-PROJECTS:END -->
